@@ -162,3 +162,18 @@
         height: 60px;
     }
 }
+
+@media (max-width: 768px) {
+  .greeting-cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .greeting-card1, .greeting-card2, .greeting-card3, 
+  .greeting-card4, .greeting-card5, .greeting-card6,
+  .greeting-card7, .greeting-card8, .greeting-card9, 
+  .greeting-card10, .greeting-card11, .greeting-card12 {
+    width: 100px;
+    transform: rotate(0);
+  }
+}
